@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Línea principal: curva C desde arriba-izquierda, luego S con loop que se cruza -->
+  <path d="M 20 25 
+           Q 5 45 10 70 
+           Q 15 95 35 105 
+           Q 55 115 75 110 
+           Q 95 105 105 100 
+           Q 115 95 120 90 
+           Q 125 85 123 80 
+           Q 121 75 115 73 
+           Q 109 71 103 72 
+           Q 97 73 93 75 
+           Q 89 77 87 80 
+           Q 85 83 87 86 
+           Q 89 89 93 88 
+           Q 97 87 101 88 
+           Q 105 89 110 93 
+           Q 115 97 120 100 
+           Q 125 103 135 105 
+           Q 145 107 155 103 
+           Q 165 99 170 93 
+           Q 175 87 173 80 
+           Q 171 73 165 70 
+           Q 159 67 152 68 
+           Q 145 69 140 72 
+           Q 135 75 133 80 
+           Q 131 85 135 90 
+           Q 139 95 145 97 
+           Q 151 99 158 98 
+           Q 165 97 170 93 
+           Q 175 89 178 83" 
+        fill="none" 
+        stroke="#5a6b5a" 
+        stroke-width="2" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"/>
+  <!-- Línea adicional que completa el loop cruzado -->
+  <path d="M 133 80 
+           Q 130 75 125 73 
+           Q 120 71 115 72 
+           Q 110 73 107 76 
+           Q 104 79 105 82 
+           Q 106 85 110 86 
+           Q 114 87 118 86 
+           Q 122 85 125 83" 
+        fill="none" 
+        stroke="#5a6b5a" 
+        stroke-width="2" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"/>
+  <!-- Círculo final abierto -->
+  <circle cx="178" cy="83" r="5" fill="none" stroke="#5a6b5a" stroke-width="2"/>
+</svg>
