@@ -17,7 +17,7 @@ body {
 
 /* Layout */
 .container {
-  max-width: 980px;
+  max-width: 833px;
   margin: 0 auto;
   padding: 0 16px 80px;
   position: relative;
@@ -33,10 +33,12 @@ body {
   z-index: 10;
 }
 
-.site-header img {
-  height: 52px;
+.site-header img,
+.site-header .logo-svg {
+  height: 120px;
   display: block;
-  filter: brightness(0.85);
+  filter: brightness(0.9);
+  width: auto;
 }
 
 /* Decorative curved line */
@@ -149,13 +151,36 @@ body::before {
 
 /* Agenda */
 .agenda-block {
-  background: rgba(246, 247, 243, 0.65);
+  background: rgba(246, 247, 243, 0.455);
   border-radius: 16px;
   padding: 40px 20px 56px;
   position: relative;
   z-index: 2;
   backdrop-filter: blur(10px);
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Ocultar scrollbar del widget de Calendly */
+.calendly-inline-widget {
+  overflow: hidden !important;
+  -ms-overflow-style: none !important;
+  scrollbar-width: none !important;
+}
+
+.calendly-inline-widget::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.calendly-inline-widget iframe {
+  overflow: hidden !important;
+  border: none !important;
+}
+
+/* Ocultar scrollbar dentro del iframe de Calendly */
+.calendly-inline-widget iframe::-webkit-scrollbar {
+  display: none !important;
 }
 
 .section-title {
@@ -258,11 +283,12 @@ body::before {
 @media (min-width: 768px) {
   .container {
     padding: 0 24px 96px;
-    max-width: 1100px;
+    max-width: 935px;
   }
 
-  .site-header img {
-    height: 60px;
+  .site-header img,
+  .site-header .logo-svg {
+    height: 140px;
   }
 
   .hero-text h1 {
@@ -274,14 +300,17 @@ body::before {
   }
 
   /* Fondo unificado */
-  .hero-block,
-  .agenda-block {
+  .hero-block {
     background: rgba(246, 247, 243, 0.65);
+  }
+  
+  .agenda-block {
+    background: rgba(246, 247, 243, 0.455);
   }
 
   /* Hero más ancho */
   .hero-block {
-    max-width: 1300px;
+    max-width: 1105px;
     margin-left: auto;
     margin-right: auto;
     padding-left: 40px;
@@ -295,4 +324,3 @@ body::before {
     margin-right: auto;
   }
 }
-

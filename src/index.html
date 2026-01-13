@@ -3,7 +3,7 @@
 <head>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400&display=swap" rel="stylesheet">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Equilibra | Acompañamiento psicológico</title>
@@ -15,7 +15,38 @@
 
   <!-- Header -->
   <header class="site-header">
-    <img src="assets/img/equilibra-logo.svg" alt="Equilibra - Acompañamiento psicológico" />
+    <svg width="600" height="500" viewBox="0 0 600 500" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
+      <style>
+        .stroke {
+          fill: none;
+          stroke: #6B7A4E;
+          stroke-width: 2.2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+        .text {
+          fill: #6B7A4E;
+          font-family: "Playfair Display", "Times New Roman", serif;
+          font-size: 48px;
+          letter-spacing: 6px;
+        }
+      </style>
+
+      <!-- Curva principal -->
+      <path class="stroke"
+            d="M130 120
+               C40 180, 40 320, 160 350
+               C260 370, 360 310, 420 260
+               C470 220, 520 220, 540 250" />
+
+      <!-- Punto final -->
+      <circle cx="540" cy="250" r="7" fill="none" stroke="#6B7A4E" stroke-width="2.2"/>
+
+      <!-- Texto -->
+      <text x="300" y="450" text-anchor="middle" class="text">
+        EQUILIBRA
+      </text>
+    </svg>
   </header>
 
   <main class="container">
