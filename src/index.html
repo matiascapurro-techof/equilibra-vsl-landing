@@ -6,135 +6,356 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400&display=swap" rel="stylesheet">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Equilibra es acompañamiento psicológico profesional. Consulta gratuita, presencial u online. Recuperá tu bienestar con un plan a tu medida.">
   <title>Equilibra | Acompañamiento psicológico</title>
 
   <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/testimonials-block.css" />
 </head>
 
 <body>
 
-  <!-- Header -->
+  <!-- Header (banner fijo) -->
   <header class="site-header">
-    <svg width="600" height="500" viewBox="0 0 600 500" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
-      <style>
-        .stroke {
-          fill: none;
-          stroke: #6B7A4E;
-          stroke-width: 2.2;
-          stroke-linecap: round;
-          stroke-linejoin: round;
-        }
-        .text {
-          fill: #6B7A4E;
-          font-family: "Playfair Display", "Times New Roman", serif;
-          font-size: 48px;
-          letter-spacing: 6px;
-        }
-      </style>
-
-      <!-- Curva principal -->
-      <path class="stroke"
-            d="M130 120
-               C40 180, 40 320, 160 350
-               C260 370, 360 310, 420 260
-               C470 220, 520 220, 540 250" />
-
-      <!-- Punto final -->
-      <circle cx="540" cy="250" r="7" fill="none" stroke="#6B7A4E" stroke-width="2.2"/>
-
-      <!-- Texto -->
-      <text x="300" y="450" text-anchor="middle" class="text">
-        EQUILIBRA
-      </text>
-    </svg>
+    <img src="assets/img/equilibra-logo.png" alt="Equilibra - Acompañamiento psicológico" class="header-logo" />
   </header>
 
-  <main class="container">
+  <main>
 
-    <!-- HERO + VIDEO -->
+    <!-- HERO + VIDEO (núcleo de la oferta) - full width -->
     <section class="hero-block">
 
-      <section class="hero-text">
-        <span class="eyebrow">@EQUILIBRA_PSI</span>
-        <h1>
-          ACOMPAÑAMIENTO<br />
-          <strong>PSICOLÓGICO</strong>
-        </h1>
-      </section>
+      <div class="hero-layout">
+        <section class="hero-text">
+          <span class="eyebrow">Acompañamiento psicológico profesional</span>
+          <h1>
+            Encontramos tu psicólogo ideal
+          </h1>
+          <p class="hero-subtitle">
+            Evaluación personalizada, un espacio de escucha y un plan claro para transitar lo que estés necesitando.
+          </p>
 
-      <section class="video-section">
-        <div class="video-wrapper">
-          <iframe
-            src="https://www.youtube.com/embed/_ge9PGr1Vy8"
-            title="Equilibra - Acompañamiento psicológico"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen>
-          </iframe>
+          <div class="hero-trust">
+            <span class="trust-pill">Atención presencial y online</span>
+          </div>
+
+          <section class="cta">
+            <a href="#agenda" class="cta-button">Reclamar consulta gratuita</a>
+            <p class="cta-note">
+              Cupos limitados · Consulta sin compromiso
+            </p>
+          </section>
+        </section>
+
+        <section class="video-section">
+          <div class="video-wrapper">
+            <iframe
+              src="https://www.youtube.com/embed/_ge9PGr1Vy8"
+              title="Equilibra - Acompañamiento psicológico"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </section>
+      </div>
+
+    </section>
+
+    <!-- BLOQUE: RESEÑAS / TESTIMONIOS (mobile first: imagen genérica + carrusel de textos) -->
+    <section class="testimonials-block">
+      <div class="testimonials-block-inner">
+        <header class="testimonials-heading">
+          <h2 class="testimonials-title">Historias reales de personas que decidieron dar el primer paso</h2>
+          <p class="testimonials-subtitle">Esto es lo que cambia cuando te das el espacio para entenderte y cuidarte.</p>
+        </header>
+
+        <div class="testimonials-generic-image">
+          <img src="assets/img/testimonios.jpg" alt="Equilibra — grupo en taller o encuentro" />
         </div>
-      </section>
 
-      <section class="cta">
-        <a href="#agenda" class="cta-button">Reclamar consulta gratuita</a>
+        <div class="testimonials-carousel-wrapper">
+          <button class="testimonials-carousel-btn testimonials-carousel-btn--prev" aria-label="Testimonio anterior">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="testimonials-items">
+            <article class="testimonial-item">
+              <p class="testimonial-quote">"Pensé que ya era tarde para pedir ayuda. Hoy miro atrás y no puedo creer el cambio. No solo en cómo me siento: en cómo me relaciono, cómo trabajo, cómo disfruto el día a día."</p>
+              <p class="testimonial-name">— Laura, 34 años</p>
+            </article>
+            <article class="testimonial-item">
+              <p class="testimonial-quote">"Lo que más me sorprendió fue la calidez. Me explicaron que no tenía que tener todo resuelto para empezar. Eso me dio confianza para abrirme sin miedo a ser juzgado."</p>
+              <p class="testimonial-name">— Martín, 41 años</p>
+            </article>
+            <article class="testimonial-item">
+              <p class="testimonial-quote">"Volví a dormir bien después de años. Parece un detalle, pero cuando tu cabeza descansa, todo lo demás empieza a ordenarse."</p>
+              <p class="testimonial-name">— Ana, 28 años</p>
+            </article>
+            <article class="testimonial-item">
+              <p class="testimonial-quote">"Después de tanto tiempo evitando hablar de lo que me pasaba, hoy tengo herramientas que uso todos los días. El proceso fue más humano de lo que imaginaba."</p>
+              <p class="testimonial-name">— Pablo, 39 años</p>
+            </article>
+          </div>
+          <button class="testimonials-carousel-btn testimonials-carousel-btn--next" aria-label="Siguiente testimonio">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOQUE: MEDIOS (Vorterix + TikTok) -->
+    <section class="medios-block">
+      <div class="medios-heading">
+        <h2 class="medios-title">En los medios</h2>
+        <p class="medios-subtitle">Radio, redes y contenido de psicología para llegar a más personas.</p>
+      </div>
+
+      <div class="medios-grid">
+        <!-- Card: Vorterix / Radio -->
+        <article class="medios-card">
+          <div class="medios-card-image-wrap">
+            <img
+              src="assets/img/foto-vorterix.jpg"
+              alt="Equilibra en Vorterix — entrevista en la radio"
+              class="medios-card-image"
+            />
+            <span class="medios-card-badge">En la radio</span>
+          </div>
+          <div class="medios-card-content">
+            <span class="medios-card-eyebrow">Nos invitaron a Vorterix</span>
+            <h3 class="medios-card-title">Escuchá el capítulo</h3>
+            <p class="medios-card-text">
+              La fundadora de Equilibra estuvo en Vorterix hablando de bienestar emocional y acompañamiento psicológico. Si querés conocernos un poco más desde otro lugar, dale play.
+            </p>
+            <a
+              href="https://open.spotify.com/episode/REEMPLAZAR_CON_LINK_REAL"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="medios-cta medios-cta--spotify"
+            >
+              <span class="medios-cta-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                  <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.091-.979-.061-1.019-.481-.041-.42.061-.979.481-1.019 4.56-1.021 8.52-.6 11.64 1.341.359.181.479.661.24 1.021zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+                </svg>
+              </span>
+              Escuchar en Spotify
+            </a>
+          </div>
+        </article>
+
+        <!-- Card: TikTok (mitad foto, mitad negro + logo) -->
+        <article class="medios-card medios-card--tiktok">
+          <div class="medios-card-image-wrap medios-card-image-wrap--tiktok">
+            <div class="medios-card-tiktok-brand" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="56" height="56" class="medios-card-tiktok-icon">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+              </svg>
+              <span class="medios-card-tiktok-followers">+100k</span>
+            </div>
+            <div class="medios-card-tiktok-photo">
+              <img
+                src="assets/img/foto-tiktok.jpg"
+                alt="Equilibra en TikTok — más de 100 mil seguidores"
+                class="medios-card-image"
+              />
+            </div>
+            <span class="medios-card-badge">TikTok</span>
+          </div>
+          <div class="medios-card-content">
+            <span class="medios-card-eyebrow">Influencer de psicología</span>
+            <h3 class="medios-card-title">Más de 100 mil seguidores</h3>
+            <p class="medios-card-text">
+              Contenido de psicología en TikTok: tips, reflexiones y acompañamiento en formato corto. Seguinos para sumar herramientas en el día a día.
+            </p>
+            <a
+              href="https://www.tiktok.com/@equilibra_psi"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="medios-cta medios-cta--tiktok"
+            >
+              <span class="medios-cta-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                  <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                </svg>
+              </span>
+              Seguir en TikTok
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTENIDO PRINCIPAL EN CONTENEDOR -->
+    <div class="container">
+
+    <!-- BLOQUE: CÓMO ES LA CONSULTA -->
+    <section class="sales-section sales-process">
+      <div class="section-heading">
+        <h2>Qué pasa cuando agendás tu consulta</h2>
+        <p>Claridad, contención y cero presión para decidir. Así es el paso a paso.</p>
+      </div>
+
+      <ol class="process-steps">
+        <li>
+          <h3>1. Agendás el día y horario que mejor te quede</h3>
+          <p>
+            Elegís entre consulta online o presencial. Vas a recibir la confirmación y un recordatorio para que no se te pase.
+          </p>
+        </li>
+        <li>
+          <h3>2. Una primera sesión para conocernos</h3>
+          <p>
+            Es el momento de contar qué te trae, qué necesitás y hacer todas las preguntas que tengas. Sin juicio, con escucha real.
+          </p>
+        </li>
+        <li>
+          <h3>3. Te presentamos un plan a tu medida</h3>
+          <p>
+            Te mostramos cómo podemos acompañarte, frecuencia, objetivos y tiempos. Sin presiones, con total transparencia.
+          </p>
+        </li>
+        <li>
+          <h3>4. Decidís con tranquilidad</h3>
+          <p>
+            Podés decidir avanzar, pensarlo un tiempo o no hacerlo. La consulta en sí ya te deja con una mirada más clara sobre tu situación.
+          </p>
+        </li>
+      </ol>
+
+      <div class="cta secondary-cta">
+        <a href="#agenda" class="cta-button cta-button-secondary">
+          Ver horarios disponibles ahora
+        </a>
         <p class="cta-note">
-          Evaluación personalizada · Sin compromiso · Atención profesional
+          La mayoría reserva en menos de 2 minutos.
         </p>
-      </section>
-
+      </div>
     </section>
 
     <!-- AGENDA -->
     <section class="agenda-block" id="agenda">
 
       <h2 class="section-title">
-        Agendá tu consulta gratuita<br />
-        <strong>online o presencial</strong>
+        Agendá ahora tu
+        <strong>consulta gratuita</strong>
       </h2>
+      <p class="section-subtitle">
+        Elegí el día y horario que mejor se adapte a tu rutina. Atendemos de forma presencial y online.
+      </p>
 
       <!-- Calendly inline widget begin -->
-      <div class="calendly-inline-widget" data-url="https://calendly.com/matiascapurro2002/prueba-frontis?hide_event_type_details=1" style="min-width:320px;height:700px;"></div>
+      <div
+        class="calendly-inline-widget"
+        data-url="https://calendly.com/matiascapurro2002/prueba-frontis?hide_event_type_details=1"
+        style="min-width:320px;height:700px;"></div>
 
       <hr class="soft-divider" />
 
       <section class="cta">
-        <a
-          class="whatsapp-button"
-          href="https://wa.me/5491137884750?text=Hola,%20quisiera%20consultar%20por%20acompañamiento%20psicológico."
-          target="_blank"
-          rel="noopener">
-          Comunicarme por WhatsApp
+        <a href="#agenda" class="whatsapp-button">
+          Completar el formulario
         </a>
+        <p class="whatsapp-note">
+          ¿Tenés dudas puntuales antes de reservar? Escribinos y te respondemos directamente por WhatsApp.
+        </p>
       </section>
 
     </section>
 
-    <section class="secondary-links">
-    <p class="secondary-title">También podés conocernos en:</p>
+    <!-- BLOQUE: FAQ -->
+    <section class="sales-section sales-faq">
+      <div class="section-heading">
+        <h2>Preguntas frecuentes</h2>
+        <p>Resolvemos las dudas más comunes antes de que agendes.</p>
+      </div>
 
-    <div class="secondary-actions">
-        <a
-        href="https://www.instagram.com/equilibra_psi"
-        target="_blank"
-        rel="noopener"
-        class="secondary-link instagram"
-        >
-        Instagram
-        </a>
-        <a
-        href="https://www.tiktok.com/@equilibra_psi"
-        target="_blank"
-        rel="noopener"
-        class="secondary-link tiktok"
-        >
-        TikTok
-        </a>
-    </div>
+      <div class="faq-accordion">
+        <article class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-1" id="faq-q1">
+            <span>¿La consulta realmente es sin costo?</span>
+            <span class="faq-chevron" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer" id="faq-1" role="region" aria-labelledby="faq-q1">
+            <p>Sí. La primera consulta es gratuita y sin obligación de continuar. Nuestro objetivo es que tengas claridad sobre cómo podemos acompañarte, independientemente de lo que decidas después.</p>
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-2" id="faq-q2">
+            <span>¿Qué diferencia hay entre la consulta online y la presencial?</span>
+            <span class="faq-chevron" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer" id="faq-2" role="region" aria-labelledby="faq-q2">
+            <p>En ambos casos hay un espacio de escucha y evaluación. La presencial permite un encuentro cara a cara; la online es ideal si vivís lejos, tenés poco tiempo o preferís la comodidad de tu espacio.</p>
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-3" id="faq-q3">
+            <span>¿Me van a “etiquetar” o diagnosticar en la primera sesión?</span>
+            <span class="faq-chevron" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer" id="faq-3" role="region" aria-labelledby="faq-q3">
+            <p>No. La primera consulta es para conocernos y entender qué te trae. Cualquier mirada más formal sobre tu situación se construye con el tiempo y siempre en diálogo con vos.</p>
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-4" id="faq-q4">
+            <span>¿Qué pasa si no estoy seguro de estar “mal suficiente” para ir?</span>
+            <span class="faq-chevron" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer" id="faq-4" role="region" aria-labelledby="faq-q4">
+            <p>No hace falta estar en crisis para pedir ayuda. Muchas personas empiezan cuando sienten que algo no cierra, que quieren entender mejor sus emociones o simplemente cuidar su salud mental. Eso ya es motivo suficiente.</p>
+          </div>
+        </article>
+      </div>
     </section>
+
+    <!-- FOOTER SIMPLE -->
+    <footer class="site-footer">
+      <p class="footer-brand">Equilibra · Acompañamiento psicológico</p>
+      <p class="footer-links">
+        También podés conocernos en
+        <a href="https://www.instagram.com/equilibra_psi" target="_blank" rel="noopener">Instagram</a>
+        y en
+        <a href="https://www.tiktok.com/@equilibra_psi" target="_blank" rel="noopener">TikTok</a>.
+      </p>
+    </footer>
+
+    </div>
 
   </main>
 
+  <!-- Botón flotante WhatsApp -->
+  <a
+    href="https://wa.me/5491137884750?text=Hola,%20quisiera%20consultar%20por%20acompañamiento%20psicológico."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Contactar por WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
   <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
   <script src="assets/js/tracking.js"></script>
+  <script src="assets/js/carousel.js"></script>
+  <script src="assets/js/faq-accordion.js"></script>
 
 </body>
 </html>
