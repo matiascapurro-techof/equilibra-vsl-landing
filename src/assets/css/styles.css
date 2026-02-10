@@ -586,6 +586,27 @@ body::before {
   color: #0f0f0f;
 }
 
+.medios-cta--youtube {
+  background: #ff0000;
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(255, 0, 0, 0.35);
+}
+
+.medios-cta--youtube .medios-cta-icon {
+  color: #fff;
+}
+
+.medios-cta--youtube:hover {
+  background: #cc0000;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(255, 0, 0, 0.45);
+}
+
+.medios-cta--youtube:hover .medios-cta-icon {
+  color: #fff;
+}
+
 @media (min-width: 768px) {
   .medios-block {
     margin-bottom: 56px;
